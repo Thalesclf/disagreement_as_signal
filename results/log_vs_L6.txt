@@ -1,0 +1,31 @@
+{
+ "tag": "vs_L6",
+ "horizon": 3,
+ "universe": "sp500",
+ "window": null,
+ "L": 6,
+ "B": 64,
+ "nosq": false,
+ "seed": 7,
+ "lam": null,
+ "target": "vs",
+ "ycol": "fwd_3m_vs",
+ "n_months_oos": 177,
+ "first_oos": "2006-02-28",
+ "last_oos": "2020-10-30",
+ "runtime_s": 42.4,
+ "features": [
+  "mom_12_1",
+  "mom_6_1",
+  "rev_1m",
+  "hi52",
+  "vol_3m",
+  "beta_12m",
+  "max_1m",
+  "skew_3m",
+  "ac1_3m",
+  "dvol_3m",
+  "dvol_trend",
+  "season"
+ ]
+}

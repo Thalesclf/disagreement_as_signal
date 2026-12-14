@@ -1,0 +1,57 @@
+raw_10_ff5                   alpha +0.0145 t=+0.77 R2=0.81 mkt_rf=+0.93 smb=+0.11 hml=-0.21 rmw=-0.08 cma=+0.08
+raw_10_ff5_umd               alpha +0.0175 t=+0.94 R2=0.81 mkt_rf=+0.91 smb=+0.10 hml=-0.23 rmw=-0.09 cma=+0.08 umd=-0.07
+raw_10_ff5_all               alpha +0.0179 t=+0.94 R2=0.82 mkt_rf=+0.94 smb=+0.13 hml=-0.24 rmw=-0.12 cma=+0.04 umd=-0.09 str=+0.00 lowvol=+0.08
+raw_10_active_ff5            alpha -0.0143 t=-0.80 R2=0.19 mkt_rf=-0.15 smb=-0.03 hml=+0.02 rmw=+0.10 cma=+0.31
+raw_10_active_ff5_umd        alpha -0.0162 t=-0.94 R2=0.20 mkt_rf=-0.14 smb=-0.02 hml=+0.04 rmw=+0.10 cma=+0.31 umd=+0.05
+raw_10_active_ff5_all        alpha -0.0123 t=-0.81 R2=0.44 mkt_rf=-0.04 smb=+0.11 hml=-0.01 rmw=-0.02 cma=+0.14 umd=-0.04 str=-0.04 lowvol=+0.33
+single_10_ff5                alpha +0.0223 t=+1.06 R2=0.80 mkt_rf=+0.93 smb=+0.13 hml=-0.17 rmw=-0.09 cma=+0.06
+single_10_ff5_umd            alpha +0.0265 t=+1.29 R2=0.81 mkt_rf=+0.92 smb=+0.12 hml=-0.21 rmw=-0.10 cma=+0.05 umd=-0.10
+single_10_ff5_all            alpha +0.0278 t=+1.29 R2=0.81 mkt_rf=+0.93 smb=+0.14 hml=-0.21 rmw=-0.12 cma=+0.02 umd=-0.12 str=-0.02 lowvol=+0.05
+single_10_active_ff5         alpha -0.0065 t=-0.34 R2=0.17 mkt_rf=-0.14 smb=-0.01 hml=+0.05 rmw=+0.08 cma=+0.28
+single_10_active_ff5_umd     alpha -0.0072 t=-0.39 R2=0.17 mkt_rf=-0.14 smb=-0.01 hml=+0.06 rmw=+0.09 cma=+0.28 umd=+0.02
+single_10_active_ff5_all     alpha -0.0023 t=-0.13 R2=0.36 mkt_rf=-0.04 smb=+0.12 hml=+0.02 rmw=-0.03 cma=+0.13 umd=-0.07 str=-0.06 lowvol=+0.30
+eb_10_ff5                    alpha +0.0156 t=+0.79 R2=0.80 mkt_rf=+0.91 smb=+0.16 hml=-0.21 rmw=-0.07 cma=+0.07
+eb_10_ff5_umd                alpha +0.0194 t=+1.01 R2=0.81 mkt_rf=+0.90 smb=+0.14 hml=-0.25 rmw=-0.08 cma=+0.07 umd=-0.09
+eb_10_ff5_all                alpha +0.0206 t=+1.04 R2=0.81 mkt_rf=+0.92 smb=+0.17 hml=-0.25 rmw=-0.10 cma=+0.03 umd=-0.11 str=-0.02 lowvol=+0.07
+eb_10_active_ff5             alpha -0.0132 t=-0.74 R2=0.21 mkt_rf=-0.16 smb=+0.01 hml=+0.01 rmw=+0.11 cma=+0.29
+eb_10_active_ff5_umd         alpha -0.0143 t=-0.83 R2=0.21 mkt_rf=-0.16 smb=+0.02 hml=+0.02 rmw=+0.11 cma=+0.29 umd=+0.03
+eb_10_active_ff5_all         alpha -0.0095 t=-0.63 R2=0.43 mkt_rf=-0.06 smb=+0.15 hml=-0.02 rmw=-0.00 cma=+0.13 umd=-0.06 str=-0.06 lowvol=+0.32
+ceb_10_ff5                   alpha +0.0243 t=+1.13 R2=0.80 mkt_rf=+0.96 smb=+0.16 hml=-0.21 rmw=-0.14 cma=+0.14
+ceb_10_ff5_umd               alpha +0.0300 t=+1.46 R2=0.82 mkt_rf=+0.93 smb=+0.14 hml=-0.26 rmw=-0.16 cma=+0.13 umd=-0.14
+ceb_10_ff5_all               alpha +0.0307 t=+1.43 R2=0.82 mkt_rf=+0.95 smb=+0.16 hml=-0.27 rmw=-0.17 cma=+0.11 umd=-0.15 str=-0.01 lowvol=+0.04
+ceb_10_active_ff5            alpha -0.0045 t=-0.26 R2=0.16 mkt_rf=-0.12 smb=+0.02 hml=+0.01 rmw=+0.03 cma=+0.36
+ceb_10_active_ff5_umd        alpha -0.0037 t=-0.22 R2=0.16 mkt_rf=-0.12 smb=+0.01 hml=+0.01 rmw=+0.03 cma=+0.36 umd=-0.02
+ceb_10_active_ff5_all        alpha +0.0006 t=+0.04 R2=0.36 mkt_rf=-0.03 smb=+0.13 hml=-0.03 rmw=-0.08 cma=+0.21 umd=-0.10 str=-0.05 lowvol=+0.29
+sel_10_ff5                   alpha +0.0136 t=+0.72 R2=0.81 mkt_rf=+0.93 smb=+0.13 hml=-0.21 rmw=-0.11 cma=+0.09
+sel_10_ff5_umd               alpha +0.0162 t=+0.87 R2=0.81 mkt_rf=+0.91 smb=+0.12 hml=-0.23 rmw=-0.11 cma=+0.09 umd=-0.06
+sel_10_ff5_all               alpha +0.0156 t=+0.81 R2=0.81 mkt_rf=+0.94 smb=+0.15 hml=-0.24 rmw=-0.14 cma=+0.05 umd=-0.08 str=+0.02 lowvol=+0.08
+sel_10_active_ff5            alpha -0.0152 t=-0.85 R2=0.18 mkt_rf=-0.15 smb=-0.01 hml=+0.02 rmw=+0.07 cma=+0.31
+sel_10_active_ff5_umd        alpha -0.0175 t=-1.00 R2=0.20 mkt_rf=-0.14 smb=-0.00 hml=+0.04 rmw=+0.08 cma=+0.32 umd=+0.06
+sel_10_active_ff5_all        alpha -0.0145 t=-0.96 R2=0.43 mkt_rf=-0.04 smb=+0.13 hml=-0.01 rmw=-0.04 cma=+0.15 umd=-0.03 str=-0.02 lowvol=+0.33
+tstat_10_ff5                 alpha +0.0082 t=+0.43 R2=0.82 mkt_rf=+0.93 smb=+0.19 hml=-0.19 rmw=-0.07 cma=+0.06
+tstat_10_ff5_umd             alpha +0.0125 t=+0.69 R2=0.83 mkt_rf=+0.92 smb=+0.17 hml=-0.23 rmw=-0.08 cma=+0.05 umd=-0.11
+tstat_10_ff5_all             alpha +0.0124 t=+0.66 R2=0.83 mkt_rf=+0.94 smb=+0.20 hml=-0.24 rmw=-0.10 cma=+0.02 umd=-0.12 str=+0.01 lowvol=+0.07
+tstat_10_active_ff5          alpha -0.0206 t=-1.15 R2=0.17 mkt_rf=-0.14 smb=+0.05 hml=+0.04 rmw=+0.11 cma=+0.28
+tstat_10_active_ff5_umd      alpha -0.0212 t=-1.22 R2=0.18 mkt_rf=-0.14 smb=+0.05 hml=+0.04 rmw=+0.11 cma=+0.28 umd=+0.02
+tstat_10_active_ff5_all      alpha -0.0177 t=-1.21 R2=0.42 mkt_rf=-0.04 smb=+0.17 hml=-0.00 rmw=-0.00 cma=+0.12 umd=-0.07 str=-0.03 lowvol=+0.32
+voladj_10_ff5                alpha +0.0097 t=+0.55 R2=0.82 mkt_rf=+0.91 smb=+0.07 hml=-0.22 rmw=-0.05 cma=+0.06
+voladj_10_ff5_umd            alpha +0.0112 t=+0.64 R2=0.82 mkt_rf=+0.91 smb=+0.06 hml=-0.23 rmw=-0.06 cma=+0.06 umd=-0.04
+voladj_10_ff5_all            alpha +0.0115 t=+0.65 R2=0.83 mkt_rf=+0.95 smb=+0.11 hml=-0.26 rmw=-0.10 cma=-0.01 umd=-0.07 str=+0.01 lowvol=+0.14
+voladj_10_active_ff5         alpha -0.0191 t=-1.07 R2=0.23 mkt_rf=-0.16 smb=-0.08 hml=+0.00 rmw=+0.12 cma=+0.29
+voladj_10_active_ff5_umd     alpha -0.0225 t=-1.30 R2=0.25 mkt_rf=-0.15 smb=-0.06 hml=+0.03 rmw=+0.13 cma=+0.29 umd=+0.08
+voladj_10_active_ff5_all     alpha -0.0186 t=-1.37 R2=0.56 mkt_rf=-0.03 smb=+0.09 hml=-0.02 rmw=-0.01 cma=+0.09 umd=-0.02 str=-0.04 lowvol=+0.39
+raw_20_ff5                   alpha +0.0177 t=+1.00 R2=0.86 mkt_rf=+0.98 smb=+0.12 hml=-0.19 rmw=-0.05 cma=+0.08
+raw_20_ff5_umd               alpha +0.0211 t=+1.23 R2=0.86 mkt_rf=+0.97 smb=+0.11 hml=-0.22 rmw=-0.06 cma=+0.08 umd=-0.08
+raw_20_ff5_all               alpha +0.0197 t=+1.09 R2=0.86 mkt_rf=+0.97 smb=+0.10 hml=-0.22 rmw=-0.06 cma=+0.08 umd=-0.08 str=+0.03 lowvol=+0.00
+raw_20_active_ff5            alpha -0.0110 t=-0.77 R2=0.21 mkt_rf=-0.09 smb=-0.03 hml=+0.03 rmw=+0.13 cma=+0.30
+raw_20_active_ff5_umd        alpha -0.0126 t=-0.89 R2=0.22 mkt_rf=-0.08 smb=-0.02 hml=+0.05 rmw=+0.13 cma=+0.30 umd=+0.04
+raw_20_active_ff5_all        alpha -0.0104 t=-0.87 R2=0.45 mkt_rf=-0.01 smb=+0.08 hml=+0.01 rmw=+0.04 cma=+0.18 umd=-0.03 str=-0.02 lowvol=+0.25
+eb_20_ff5                    alpha +0.0174 t=+0.99 R2=0.86 mkt_rf=+0.99 smb=+0.11 hml=-0.20 rmw=-0.08 cma=+0.10
+eb_20_ff5_umd                alpha +0.0208 t=+1.24 R2=0.86 mkt_rf=+0.97 smb=+0.10 hml=-0.23 rmw=-0.08 cma=+0.09 umd=-0.09
+eb_20_ff5_all                alpha +0.0193 t=+1.09 R2=0.86 mkt_rf=+0.97 smb=+0.10 hml=-0.24 rmw=-0.09 cma=+0.09 umd=-0.08 str=+0.03 lowvol=+0.01
+eb_20_active_ff5             alpha -0.0114 t=-0.79 R2=0.20 mkt_rf=-0.09 smb=-0.03 hml=+0.02 rmw=+0.10 cma=+0.32
+eb_20_active_ff5_umd         alpha -0.0129 t=-0.90 R2=0.21 mkt_rf=-0.08 smb=-0.03 hml=+0.03 rmw=+0.11 cma=+0.32 umd=+0.04
+eb_20_active_ff5_all         alpha -0.0108 t=-0.91 R2=0.46 mkt_rf=-0.00 smb=+0.07 hml=-0.00 rmw=+0.01 cma=+0.19 umd=-0.03 str=-0.01 lowvol=+0.26
+bench_ff5                    alpha +0.0288 t=+2.06 R2=0.91 mkt_rf=+1.08 smb=+0.14 hml=-0.23 rmw=-0.18 cma=-0.22
+bench_ff5_umd                alpha +0.0337 t=+2.57 R2=0.92 mkt_rf=+1.06 smb=+0.13 hml=-0.27 rmw=-0.19 cma=-0.23 umd=-0.12
+bench_ff5_all                alpha +0.0301 t=+2.68 R2=0.95 mkt_rf=+0.98 smb=+0.02 hml=-0.24 rmw=-0.10 cma=-0.10 umd=-0.05 str=+0.04 lowvol=-0.25

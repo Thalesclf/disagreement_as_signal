@@ -1,0 +1,47 @@
+A done
+B_noise_directions 0
+B_noise_directions 1
+B_noise_directions 2
+B_noise_directions 3
+B_noise_directions 4
+B_noise_directions 5
+B_noise_directions 6
+B_noise_directions 7
+B_noise_directions 8
+B_noise_directions 9
+B_noise_directions 10
+B_noise_directions 11
+B_noise_directions 12
+B_noise_directions 13
+B_noise_directions 14
+B_noise_directions 15
+B_noise_directions 16
+B_noise_directions 17
+B_noise_directions 18
+B_noise_directions 19
+C_signal_directions 0
+C_signal_directions 1
+C_signal_directions 2
+C_signal_directions 3
+C_signal_directions 4
+C_signal_directions 5
+C_signal_directions 6
+C_signal_directions 7
+C_signal_directions 8
+C_signal_directions 9
+C_signal_directions 10
+C_signal_directions 11
+C_signal_directions 12
+C_signal_directions 13
+C_signal_directions 14
+C_signal_directions 15
+C_signal_directions 16
+C_signal_directions 17
+C_signal_directions 18
+C_signal_directions 19
+===== A_name_specific
+rho_s_abserr=0.481±0.002  ic_true_lo=0.560±0.003  ic_true_hi=0.204±0.004  cap_raw_10=0.162±0.007  cap_eb_10=0.485±0.006  surp_raw_10=9.536±0.074  surp_eb_10=0.330±0.034  surp_ebsel_raw_10=2.843±0.054  cap_raw_20=0.202±0.006  cap_eb_20=0.465±0.004  surp_raw_20=7.602±0.049  surp_eb_20=0.280±0.030  surp_ebsel_raw_20=2.847±0.043  cap_raw_50=0.276±0.004  cap_eb_50=0.436±0.003  surp_raw_50=5.255±0.029  surp_eb_50=0.217±0.024  surp_ebsel_raw_50=2.861±0.029
+===== B_noise_directions
+rho_s_abserr=0.149±0.019  ic_true_lo=0.932±0.006  ic_real_lo=0.060±0.002  ic_true_hi=0.880±0.011  ic_real_hi=0.058±0.002  cap_raw_10=0.914±0.007  cap_eb_10=0.919±0.006  surp_raw_10=-0.514±0.125  surp_eb_10=-0.701±0.111  surp_ebsel_raw_10=-0.537±0.125  cap_ceb_10=0.933±0.006  cap_raw_20=0.912±0.007  cap_eb_20=0.916±0.007  surp_raw_20=-0.461±0.112  surp_eb_20=-0.623±0.099  surp_ebsel_raw_20=-0.477±0.111  cap_ceb_20=0.932±0.006  cap_raw_50=0.914±0.007  cap_eb_50=0.916±0.007  surp_raw_50=-0.371±0.089  surp_eb_50=-0.494±0.080  surp_ebsel_raw_50=-0.377±0.089  cap_ceb_50=0.934±0.006  d_ceb_raw_10=0.019±0.003  d_eb_raw_10=0.004±0.002  d_ceb_raw_20=0.019±0.003  d_eb_raw_20=0.003±0.002  d_ceb_raw_50=0.020±0.003  d_eb_raw_50=0.002±0.001
+===== C_signal_directions
+rho_s_abserr=0.245±0.026  ic_true_lo=0.919±0.011  ic_real_lo=0.054±0.003  ic_true_hi=0.935±0.011  ic_real_hi=0.093±0.005  cap_raw_10=0.952±0.008  cap_eb_10=0.943±0.009  surp_raw_10=-0.778±0.136  surp_eb_10=-0.908±0.124  surp_ebsel_raw_10=-0.764±0.135  cap_ceb_10=0.943±0.009  cap_raw_20=0.948±0.008  cap_eb_20=0.944±0.008  surp_raw_20=-0.681±0.124  surp_eb_20=-0.796±0.114  surp_ebsel_raw_20=-0.676±0.123  cap_ceb_20=0.940±0.008  cap_raw_50=0.944±0.008  cap_eb_50=0.943±0.008  surp_raw_50=-0.523±0.100  surp_eb_50=-0.611±0.093  surp_ebsel_raw_50=-0.523±0.100  cap_ceb_50=0.937±0.008  d_ceb_raw_10=-0.009±0.002  d_eb_raw_10=-0.009±0.002  d_ceb_raw_20=-0.008±0.002  d_eb_raw_20=-0.005±0.002  d_ceb_raw_50=-0.007±0.002  d_eb_raw_50=-0.001±0.001

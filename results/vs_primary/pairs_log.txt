@@ -1,0 +1,47 @@
+conc                          0.52448  t= 97.59  t12= 108.46
+rho_mean                      0.00227  t= 4.57  t12= 2.95
+rho_s2_premexp                0.62935  t= 52.85  t12= 32.76
+s2_over_premexp               0.00982  t= 10.20  t12= 5.99
+factor_r2_lo                  0.13514  t= 17.80  t12= 17.67
+factor_r2_hi                  0.22842  t= 23.74  t12= 24.81
+epi_share                     0.00228  t= 8.38  t12= 5.14
+v_over_w                      0.99458  t= 1263.41  t12= 818.45
+all_g                         0.04418  t= 3.57  t12= 3.63
+all_v                         0.03516  t= 3.65  t12= 3.14
+all_gv                        0.05533  t= 3.54  t12= 3.54
+all2_g                        0.04527  t= 3.65  t12= 3.75
+all2_w                        0.02236  t= 2.91  t12= 2.42
+all2_rho                     -0.02418  t=-3.32  t12=-3.19
+all2_gw                       0.03672  t= 2.48  t12= 2.27
+all2_grho                    -0.02831  t=-2.50  t12=-2.48
+conc_d0_lowv                  0.50034  t= 742.98  t12= 696.57
+conc_d0_highv                 0.50324  t= 639.60  t12= 674.91
+conc_d1_lowv                  0.50319  t= 360.57  t12= 346.59
+conc_d1_highv                 0.50880  t= 249.38  t12= 253.27
+conc_d2_lowv                  0.50493  t= 240.49  t12= 250.87
+conc_d2_highv                 0.51402  t= 167.77  t12= 177.62
+conc_d3_lowv                  0.50890  t= 181.93  t12= 183.92
+conc_d3_highv                 0.52099  t= 121.26  t12= 134.23
+conc_d4_lowv                  0.51098  t= 132.12  t12= 137.48
+conc_d4_highv                 0.52543  t= 95.55  t12= 104.85
+conc_d5_lowv                  0.51474  t= 107.19  t12= 109.27
+conc_d5_highv                 0.53230  t= 78.40  t12= 87.73
+conc_d6_lowv                  0.51935  t= 87.78  t12= 90.86
+conc_d6_highv                 0.53791  t= 65.61  t12= 73.50
+conc_d7_lowv                  0.52500  t= 75.34  t12= 78.76
+conc_d7_highv                 0.54556  t= 56.68  t12= 63.37
+conc_d8_lowv                  0.53240  t= 61.53  t12= 64.27
+conc_d8_highv                 0.55635  t= 47.59  t12= 53.54
+conc_d9_lowv                  0.55197  t= 46.72  t12= 46.87
+conc_d9_highv                 0.57315  t= 37.90  t12= 40.01
+conc_lowv_minus_highv        -0.01460  t=-3.62  t12=-3.30
+conc_top_gap_decile           0.56256  t= 42.91  t12= 44.54
+conc_bottom_gap_decile        0.50179  t= 882.65  t12= 883.61
+bnd_conc                      0.52891  t= 50.52  t12= 43.05
+bnd_epi_inversion             0.12202  t= 23.24  t12= 14.36
+bnd_epi_share                 0.00157  t= 7.74  t12= 4.83
+bnd_g                        -0.00816  t=-0.38  t12=-0.35
+bnd_v                         0.00259  t= 0.17  t12= 0.16
+bnd_gv                        0.01325  t= 0.41  t12= 0.38
+bnd_conc_lowv_minus_highv     0.00218  t= 0.31  t12= 0.29
+months 174 pairs/month 89035
